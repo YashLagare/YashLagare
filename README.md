@@ -298,7 +298,7 @@ Social media application inspired by Twitter, supporting tweet creation, likes, 
 **Frontend Developer Intern · NeoSao Services Pvt. Ltd.**
 `July 2025 – June 2026`
 
-Building responsive, production-grade client applications using React.js, Next.js, TypeScript, and Tailwind CSS.
+Built responsive, production-grade client applications using React.js, Next.js, TypeScript, and Tailwind CSS.
 
 - Developed and maintained reusable React/Next.js component libraries used across multiple client-facing production applications, reducing duplicate UI code and speeding up feature delivery
 - Integrated REST APIs end-to-end across 15+ client-facing production applications, connecting frontend interfaces to backend services and handling 30+ distinct data workflows (orders, auth, admin CRUD, vendor management)
