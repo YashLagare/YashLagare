@@ -39,16 +39,16 @@
 
 ```yaml
 name: Yash Lagare
-title: "Frontend Developer (React/Next.js/TypeScript) → Full Stack Engineer"
+title: "Frontend-Focused Full Stack Developer"
 tagline: "I build fast, scalable web apps with Node.js, PostgreSQL & MongoDB"
 status: Open to opportunities
 ```
 
-I'm a **Frontend Developer (React / Next.js / TypeScript)** transitioning into **Full Stack** engineering — I build fast, scalable, production-grade web applications backed by **Node.js, PostgreSQL, and MongoDB**. My core focus is performant, accessible, component-driven UI engineering (SSR, App Router, reusable component libraries) alongside deep full-stack ownership across authentication systems, real-time infrastructure (Socket.IO, Stream), payment integrations (Razorpay), and AI-powered product features (OpenAI image-generation pipelines).
+I'm a **Frontend-Focused Full Stack Developer** — I build fast, scalable, production-grade web applications using **React.js, Next.js, and TypeScript** on the frontend, backed by **Node.js, PostgreSQL, and MongoDB** on the backend. My core focus is performant, accessible, component-driven UI engineering (SSR, App Router, reusable component libraries) alongside full-stack ownership across authentication systems, real-time infrastructure (Socket.IO, Stream), payment integrations (Razorpay), and AI-powered product features (OpenAI image-generation pipelines).
 
 I approach engineering with a **product mindset** — thinking beyond feature delivery toward system architecture, data contracts, and long-term maintainability. I care about **architecture over hacks**: clean typed contracts, modular systems, and UI built to scale beyond the first commit.
 
-Currently working as a **Frontend Developer Intern**, integrating APIs across 15+ production client applications and shipping reusable component libraries used in real deployments.
+Completed a one-year internship as a **Frontend Developer Intern**, integrating APIs across 15+ production client applications and shipping reusable component libraries used in real deployments.
 
 <table align="center">
 <tr>
