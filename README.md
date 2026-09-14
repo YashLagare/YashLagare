@@ -44,7 +44,7 @@ tagline: "I build fast, scalable web apps with Node.js, PostgreSQL & MongoDB"
 status: Open to opportunities
 ```
 
-I'm a **Frontend-Focused Full Stack Developer** — I build fast, scalable, production-grade web applications using **React.js, Next.js, and TypeScript** on the frontend, backed by **Node.js, PostgreSQL, and MongoDB** on the backend. My core focus is performant, accessible, component-driven UI engineering (SSR, App Router, reusable component libraries) alongside full-stack ownership across authentication systems, real-time infrastructure (Socket.IO, Stream), payment integrations (Razorpay), and AI-powered product features (OpenAI image-generation pipelines).
+I'm a **Frontend-Focused Full Stack Developer** — I build fast, scalable, production-grade web applications using **React.js, Next.js, and TypeScript** on the frontend, backed by **Node.js, PostgreSQL, and MongoDB** on the backend. My core focus is performant, accessible, component-driven UI engineering (SSR, App Router, reusable component libraries) alongside full-stack ownership across authentication systems, real-time infrastructure (Socket.IO, Stream), payment integrations (Razorpay, Stripe, Lemon Squeezy), and AI-powered product features (OpenAI image-generation pipelines, AI-assisted document Q&A).
 
 I approach engineering with a **product mindset** — thinking beyond feature delivery toward system architecture, data contracts, and long-term maintainability. I care about **architecture over hacks**: clean typed contracts, modular systems, and UI built to scale beyond the first commit.
 
@@ -96,7 +96,7 @@ Completed a one-year internship as a **Frontend Developer Intern**, integrating 
 <img src="https://skillicons.dev/icons?i=git,github,vercel,render,vscode,postman" />
 </p>
 
-> Auth stack: **NextAuth**, **Clerk**, **JWT**, **bcrypt.js**
+> Auth stack: **NextAuth**, **Clerk**, **Better Auth**, **JWT**, **bcrypt.js**
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 
@@ -105,7 +105,8 @@ Completed a one-year internship as a **Frontend Developer Intern**, integrating 
 | Domain | Proficiency | Details |
 |---|---|---|
 | AI-Powered Image Generation | ⭐⭐⭐⭐ | Integrated OpenAI GPT Image models into a production app (PixelForge) for style-transfer image generation with dynamic prompt engineering |
-| Prompt Engineering | ⭐⭐⭐⭐ | Designed structured prompts for consistent, controllable generative outputs across multiple artistic presets |
+| AI-Assisted Document Q&A | ⭐⭐⭐⭐ | Built Docsy, a multi-tenant workspace where users ask questions against selected documents and get streamed, source-referenced answers |
+| Prompt Engineering | ⭐⭐⭐⭐ | Designed structured prompts for consistent, controllable generative outputs across multiple artistic presets and document-grounded Q&A |
 | AI-Assisted Engineering Workflows | ⭐⭐⭐⭐ | Used AI-assisted development to accelerate feature delivery while maintaining strict TypeScript type safety |
 | API-Level AI Integration | ⭐⭐⭐ | Wired third-party AI APIs into full-stack apps with quota systems, usage tiers, and generation-history tracking |
 
@@ -129,6 +130,25 @@ Production-grade browser automation platform enabling teams to visually build, c
 | **Repository** | [GitHub](https://github.com/YashLagare/FlowForge) · [Live](https://flow-forge-ebon.vercel.app/) |
 
 Built using React Flow for drag-and-drop workflow creation, Liveblocks for real-time multiplayer collaboration, Trigger.dev for durable background jobs, and Stagehand + Browserbase for browser automation. Powered by Drizzle ORM, Neon PostgreSQL, and Next.js Server Actions, FlowForge showcases modern SaaS architecture with scalable workflow execution, secure authentication, and production-ready engineering practices.
+
+</details>
+
+<details>
+<summary><b>📄 Docsy — Multi-Tenant AI Document Workspace</b></summary>
+<br/>
+
+Multi-tenant document workspace that helps users organize documents and understand long-form content through AI-assisted, source-referenced question answering.
+
+| Aspect | Detail |
+|---|---|
+| **Stack** | Next.js 16, React 19, TypeScript, PostgreSQL (Neon), Prisma ORM, Better Auth, Stripe, Resend, Tailwind CSS |
+| **Scale** | Multi-tenant workspace architecture with isolated documents, chats, members, usage, and subscriptions |
+| **Performance** | Streamed AI-generated responses for a responsive document Q&A experience |
+| **Security** | Better Auth-based authentication with organization membership management |
+| **Impact** | Source-referenced answers that make it easy to trace generated content back to the original documents |
+| **Repository** | [GitHub](https://github.com/YashLagare/Docsy) · [Live](https://docsy-smoky.vercel.app/) |
+
+Supports uploading and managing PDF, DOCX, TXT, and Markdown documents, workspace-scoped search across documents and chats, usage tracking with server-controlled subscription entitlements, and Stripe-powered billing — built as a genuinely multi-tenant SaaS rather than a single-user tool.
 
 </details>
 
