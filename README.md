@@ -24,6 +24,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashlagare)
 [![Gmail](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashlagare77@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-2E1065?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YashLagare)
+[![Twitter](https://img.shields.io/badge/Twitter-4C1D95?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YashLagare)
+[![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yashlagare/)
 
 <br/>
 
@@ -40,33 +42,17 @@
 ```yaml
 name: Yash Lagare
 title: "Frontend-Focused Full Stack Developer"
-tagline: "I build fast, scalable web apps with Node.js, PostgreSQL & MongoDB"
+tagline: "I build fast, scalable web apps with Next.js, Node.js, PostgreSQL & MongoDB"
 status: Open to opportunities
 ```
 
-I'm a **Frontend-Focused Full Stack Developer** — I build fast, scalable, production-grade web applications using **React.js, Next.js, and TypeScript** on the frontend, backed by **Node.js, PostgreSQL, and MongoDB** on the backend. My core focus is performant, accessible, component-driven UI engineering (SSR, App Router, reusable component libraries) alongside full-stack ownership across authentication systems, real-time infrastructure (Socket.IO, Stream), payment integrations (Razorpay, Stripe, Lemon Squeezy), and AI-powered product features (OpenAI image-generation pipelines, AI-assisted document Q&A).
+I'm a **Frontend-Focused Full Stack Developer** who builds production-grade web applications with **React.js, Next.js, and TypeScript** on the frontend, backed by **Node.js, PostgreSQL, and MongoDB**. My core focus is performant, component-driven UI engineering (SSR, App Router, reusable component libraries), alongside full-stack ownership of authentication, real-time systems (Socket.IO, Stream, Liveblocks), payments (Stripe, Razorpay, Lemon Squeezy), background workflows (Trigger.dev, Inngest), and AI-powered features (RAG, document Q&A, image generation).
 
-I approach engineering with a **product mindset** — thinking beyond feature delivery toward system architecture, data contracts, and long-term maintainability. I care about **architecture over hacks**: clean typed contracts, modular systems, and UI built to scale beyond the first commit.
+I approach engineering with a **product mindset**: thinking beyond feature delivery toward system architecture, data contracts, and long-term maintainability. I care about **architecture over hacks**, with typed contracts, modular systems, and UI built to scale beyond the first commit.
 
-Completed a one-year internship as a **Frontend Developer Intern**, integrating APIs across 15+ production client applications and shipping reusable component libraries used in real deployments.
+Completed a one-year internship as a **Frontend Developer Intern**, delivering applications across 15+ client-facing projects.
 
-<table align="center">
-<tr>
-<td>
-
-**🎯 Open To**
-
-- Frontend Developer
-- Full Stack Developer
-- Web Developer
-- React Developer
-- Software Engineer
-- MERN Stack Developer
-- Next.js Developer
-
-</td>
-</tr>
-</table>
+**🎯 Open To:** Frontend · Full Stack · Web · React · Next.js · MERN Stack Developer · Software Engineer
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 
@@ -74,240 +60,158 @@ Completed a one-year internship as a **Frontend Developer Intern**, integrating 
 
 **Languages**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=js,ts,html,css" />
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=js,ts,html,css" /></p>
 
 **Frontend**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" />
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" /></p>
 
 **Backend & Databases**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma" />
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma" /></p>
 
 **Cloud, DevOps & Tooling**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vercel,render,vscode,postman" />
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=git,github,vercel,sentry,vscode,postman" /></p>
 
-> Auth stack: **NextAuth**, **Clerk**, **Better Auth**, **JWT**, **bcrypt.js**
+> **Auth:** NextAuth / Auth.js, Clerk, Better Auth, JWT, bcrypt.js<br/>
+> **Data & ORM:** Prisma, Drizzle ORM, Neon, pgvector, Convex<br/>
+> **State & Data Fetching:** Redux Toolkit, Zustand, TanStack Query
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 
-## 🟣 AI / Applied ML Integration
+## 🟣 AI Integration
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| AI-Powered Image Generation | ⭐⭐⭐⭐ | Integrated OpenAI GPT Image models into a production app (PixelForge) for style-transfer image generation with dynamic prompt engineering |
-| AI-Assisted Document Q&A | ⭐⭐⭐⭐ | Built Docsy, a multi-tenant workspace where users ask questions against selected documents and get streamed, source-referenced answers |
-| Prompt Engineering | ⭐⭐⭐⭐ | Designed structured prompts for consistent, controllable generative outputs across multiple artistic presets and document-grounded Q&A |
-| AI-Assisted Engineering Workflows | ⭐⭐⭐⭐ | Used AI-assisted development to accelerate feature delivery while maintaining strict TypeScript type safety |
-| API-Level AI Integration | ⭐⭐⭐ | Wired third-party AI APIs into full-stack apps with quota systems, usage tiers, and generation-history tracking |
+| RAG & Code Intelligence | ⭐⭐⭐⭐ | Built RepoLens with Tree-sitter AST chunking, pgvector similarity search, and answers citing file paths and line numbers |
+| AI-Assisted Document Q&A | ⭐⭐⭐⭐ | Built Docsy, a multi-tenant workspace with streamed, source-referenced answers |
+| AI Image Generation | ⭐⭐⭐⭐ | Integrated OpenAI GPT Image models into PixelForge with dynamic prompt engineering |
+| AI Workflow Automation | ⭐⭐⭐⭐ | Added AI-powered nodes and Stagehand browser automation to FlowForge |
+| AI-Assisted Engineering | ⭐⭐⭐⭐ | Used AI-assisted development to ship faster while keeping strict TypeScript type safety |
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 
 ## 🟣 Featured Projects
 
 <details>
-<summary><b>⚡ FlowForge — AI-Powered Browser Automation Platform</b></summary>
+<summary><b>⚡ FlowForge: AI-Powered Workflow Automation Platform</b></summary>
 <br/>
 
-Production-grade browser automation platform enabling teams to visually build, collaborate on, and execute browser automation workflows without writing complex scripts.
+Visually build, collaborate on, schedule, and run browser automation workflows without writing code.
 
 | Aspect | Detail |
 |---|---|
 | **Stack** | Next.js 16, React 19, TypeScript, React Flow, Liveblocks, Trigger.dev, Stagehand, Browserbase, Drizzle ORM, Neon PostgreSQL, Clerk, Tailwind CSS, shadcn/ui |
-| **Scale** | Visual workflow builder with real-time collaboration and durable background workflow execution |
-| **Performance** | Server Actions, background processing with Trigger.dev, optimized serverless architecture, scalable workflow execution |
-| **Security** | Clerk authentication, organization-based access control, role-based authorization, subscription feature gating |
-| **Impact** | Simplifies browser automation through a collaborative visual workflow builder for developers, QA engineers, and business teams |
-| **Repository** | [GitHub](https://github.com/YashLagare/FlowForge) · [Live](https://flow-forge-ebon.vercel.app/) |
-
-Built using React Flow for drag-and-drop workflow creation, Liveblocks for real-time multiplayer collaboration, Trigger.dev for durable background jobs, and Stagehand + Browserbase for browser automation. Powered by Drizzle ORM, Neon PostgreSQL, and Next.js Server Actions, FlowForge showcases modern SaaS architecture with scalable workflow execution, secure authentication, and production-ready engineering practices.
+| **Highlights** | Loop/iterator nodes, cron scheduling, AI-powered nodes, real-time multiplayer editing with live cursors |
+| **Integrations** | Google Sheets with encrypted reusable Connections, Resend emails, Sentry monitoring |
+| **Security** | Clerk organizations, role-based access, subscription feature gating |
+| **Links** | [GitHub](https://github.com/YashLagare/FlowForge) · [Live](https://flow-forge-ebon.vercel.app/) |
 
 </details>
 
 <details>
-<summary><b>📄 Docsy — Multi-Tenant AI Document Workspace</b></summary>
+<summary><b>🔍 RepoLens: AI Codebase Analysis Platform</b></summary>
 <br/>
 
-Multi-tenant document workspace that helps users organize documents and understand long-form content through AI-assisted, source-referenced question answering.
+Understand unfamiliar repositories, spot issues, and chat with your codebase.
 
 | Aspect | Detail |
 |---|---|
-| **Stack** | Next.js 16, React 19, TypeScript, PostgreSQL (Neon), Prisma ORM, Better Auth, Stripe, Resend, Tailwind CSS |
-| **Scale** | Multi-tenant workspace architecture with isolated documents, chats, members, usage, and subscriptions |
-| **Performance** | Streamed AI-generated responses for a responsive document Q&A experience |
-| **Security** | Better Auth-based authentication with organization membership management |
-| **Impact** | Source-referenced answers that make it easy to trace generated content back to the original documents |
-| **Repository** | [GitHub](https://github.com/YashLagare/Docsy) · [Live](https://docsy-smoky.vercel.app/) |
-
-Supports uploading and managing PDF, DOCX, TXT, and Markdown documents, workspace-scoped search across documents and chats, usage tracking with server-controlled subscription entitlements, and Stripe-powered billing — built as a genuinely multi-tenant SaaS rather than a single-user tool.
+| **Stack** | Next.js 16, React 19, TypeScript, PostgreSQL, pgvector, Prisma, OpenRouter, Vercel AI SDK, Tree-sitter, Auth.js, Stripe, Tailwind CSS |
+| **Highlights** | GitHub/ZIP import, AST parsing, code health scoring with severity levels, interactive Code Explorer |
+| **AI** | RAG-based Q&A with file and line references, AI file summaries, static analysis + LLM reviews |
+| **Security** | Google, GitHub, and email sign-in; AES-256-GCM encrypted GitHub tokens |
+| **Links** | [GitHub](https://github.com/YashLagare/RepoLens-) · [Live](https://repo-lens-umber-seven.vercel.app/) |
 
 </details>
 
 <details>
-<summary><b>🧾 InvoicePilot — Full Stack Invoice Management SaaS</b></summary>
+<summary><b>📄 Docsy: Multi-Tenant AI Document Workspace</b></summary>
 <br/>
 
-Full-stack invoice management platform enabling authenticated users to create, edit, and track invoices end-to-end, with PDF generation, automated email reminders, and dashboard analytics.
+Organize documents and ask AI questions with source-referenced answers.
 
 | Aspect | Detail |
 |---|---|
-| **Stack** | Next.js (App Router), TypeScript, Prisma, PostgreSQL, NextAuth, Tailwind CSS, shadcn/ui |
-| **Scale** | Full invoice lifecycle: create → edit → PDF → email → payment tracking |
-| **Performance** | Server Actions & Route Handlers for optimized full-stack data flow |
-| **Security** | Passwordless magic-link auth via NextAuth, ownership-based authorization on delete/edit |
-| **Impact** | Dashboard analytics with revenue visualization for freelancers & small businesses |
-| **Repository** | [GitHub](https://github.com/YashLagare/InvoicePilot) · [Live](https://invoice-pilot-gold.vercel.app/) |
-
-Built with Zod + Conform for strict schema validation, jsPDF for downloadable invoices, and Nodemailer for automated reminder workflows — designed as a real, production-ready SaaS rather than a demo CRUD app.
+| **Stack** | Next.js 16, React 19, TypeScript, Neon PostgreSQL, Prisma, Better Auth, Stripe, Resend, Tailwind CSS |
+| **Highlights** | PDF, DOCX, TXT, and Markdown uploads; streamed responses; workspace-scoped search |
+| **SaaS** | Isolated workspaces, member management, usage tracking, server-controlled entitlements |
+| **Links** | [GitHub](https://github.com/YashLagare/Docsy) · [Live](https://docsy-smoky.vercel.app/) |
 
 </details>
 
 <details>
-<summary><b>🎨 PixelForge AI Studio — AI Image Transformation Platform</b></summary>
+<summary><b>🧾 InvoicePilot: Full Stack Invoicing SaaS</b></summary>
 <br/>
 
-AI-powered image restyling platform transforming user-uploaded images into artistic outputs using OpenAI's image models, with a studio-grade preset interface.
+The complete invoice lifecycle for freelancers and small businesses, from creation to online payment.
 
 | Aspect | Detail |
 |---|---|
-| **Stack** | Next.js, TypeScript, OpenAI, PostgreSQL, Drizzle ORM, Clerk, ImageKit, Tailwind CSS |
-| **Scale** | Multiple restyle presets (Anime, 3D, Clay, etc.) with quota-based Free/Pro/Studio tiers |
-| **Performance** | Optimized image upload/delivery pipeline via ImageKit |
-| **Security** | Clerk-based authentication and session management |
-| **Impact** | Real-time preview and generation-history tracking across all user tiers |
-| **Repository** | [GitHub](https://github.com/YashLagare/pixelForge) · [Live](https://pixel-forge-zeta.vercel.app/) |
-
-Strict TypeScript typing enforced across API contracts and database models, combined with advanced prompt engineering to keep generative outputs consistent and controllable.
+| **Stack** | Next.js (App Router), TypeScript, Prisma, PostgreSQL, NextAuth, Stripe, Nodemailer, jsPDF, Zod, Conform, shadcn/ui |
+| **Highlights** | Live split-screen invoice builder, client directory, public invoice portal, PDF generation |
+| **Payments** | Stripe Checkout with automatic reconciliation, receipts, duplicate payment prevention |
+| **Insights** | Revenue analytics and invoice activity timeline |
+| **Links** | [GitHub](https://github.com/YashLagare/InvoicePilot) · [Live](https://invoice-pilot-gold.vercel.app/) |
 
 </details>
 
 <details>
-<summary><b>💻 DevCanvas — Community Code Sharing Platform</b></summary>
+<summary><b>🎨 PixelForge AI Studio: AI Image Transformation</b></summary>
 <br/>
 
-Community-driven platform for creating, discovering, and managing code snippets with real-time sync and premium execution features.
+Restyle uploaded images into artistic outputs (Anime, 3D, Clay, and more).
 
 | Aspect | Detail |
 |---|---|
-| **Stack** | Next.js, Convex, Clerk, Monaco Editor, Lemon Squeezy, TypeScript, Tailwind CSS |
-| **Scale** | Real-time database sync via Convex across snippets, comments, and stars |
-| **Performance** | Read-only Monaco Editor integration for fast, accurate code viewing |
-| **Security** | Clerk auth with webhook-driven user synchronization |
-| **Impact** | Pro subscription tier via Lemon Squeezy with language-gated premium execution |
-| **Repository** | [GitHub](https://github.com/YashLagare/DevCanvas) · [Live](https://dev-canvas-your-coding-workspace.vercel.app/) |
+| **Stack** | Next.js, TypeScript, OpenAI, PostgreSQL, Drizzle ORM, Clerk, ImageKit, Tailwind CSS, Radix UI |
+| **Highlights** | Free/Pro/Studio quota tiers, generation history, real-time preview |
+| **Links** | [GitHub](https://github.com/YashLagare/pixelForge) · [Live](https://pixel-forge-zeta.vercel.app/) |
 
 </details>
 
 <details>
-<summary><b>📡 Connectify — Real-Time Messaging & Video Platform</b></summary>
+<summary><b>📡 Connectify: Real-Time Collaboration Platform</b></summary>
 <br/>
 
-Real-time communication platform for team messaging and video calls, built for production-grade concurrency and cross-service sync.
+Team messaging, video calls, and audio huddles in one app.
 
 | Aspect | Detail |
 |---|---|
-| **Stack** | React, Express, MongoDB, Clerk, Stream Chat, Stream Video, Inngest |
-| **Scale** | Public/private channels, direct messaging, threaded conversations, pinned messages |
-| **Performance** | Event-driven user sync between Clerk, MongoDB, and Stream via Inngest |
-| **Security** | Clerk-authenticated middleware protecting all backend APIs |
-| **Impact** | High-quality video conferencing alongside real-time chat in one unified app |
-| **Repository** | [GitHub](https://github.com/YashLagare/Connectify) · [Live](https://connectify-frontend-alpha.vercel.app/auth) |
+| **Stack** | React, Express, MongoDB, Clerk, Stream Chat, Stream Video, Inngest, TanStack Query, Tailwind CSS, Framer Motion |
+| **Highlights** | Channels, DMs, threads, audio huddles, HD video, Command Palette, dark/light themes |
+| **AI** | Channel and thread summarization with action-item extraction |
+| **Links** | [GitHub](https://github.com/YashLagare/Connectify) · [Live](https://connectify-frontend-alpha.vercel.app/auth) |
 
 </details>
 
 <details>
-<summary><b>🧑‍💻 DevScreen — MERN Online Interview Platform</b></summary>
+<summary><b>🍔 QuickBite: Multi-Role Food Delivery Platform</b></summary>
 <br/>
 
-Full-stack interview platform streamlining technical interviews with secure auth and real-time interviewer–candidate communication.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | MERN, Clerk, Stream Chat, React Query, Axios, Inngest |
-| **Scale** | Role-based workflows for candidates and interviewers |
-| **Performance** | React Query + Axios for efficient, cached data fetching |
-| **Security** | Clerk-based authentication across all interview sessions |
-| **Impact** | Automated background workflows via Inngest for reliability at scale |
-| **Repository** | [GitHub](https://github.com/YashLagare/Online-interview-platform) · [Live](https://online-interview-platform-r8d4.onrender.com) |
-
-</details>
-
-<details>
-<summary><b>💬 Chatzy — Real-Time Chat Application</b></summary>
-<br/>
-
-Fully responsive one-to-one real-time chat app with live presence tracking.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | MERN, Socket.IO, Zustand, JWT, TailwindCSS, DaisyUI |
-| **Scale** | Real-time one-to-one messaging with live online/offline presence |
-| **Performance** | Zustand for lightweight, efficient global state management |
-| **Security** | JWT-based authentication and authorization |
-| **Impact** | Instant feedback UX via React Hot Toast notifications |
-| **Repository** | [GitHub](https://github.com/YashLagare/fullstack-chat-app) · [Live](https://fullstack-chat-app-ygde.onrender.com) |
-
-</details>
-
-<details>
-<summary><b>🛒 E-Com Store — E-Commerce Web Application</b></summary>
-<br/>
-
-Secure e-commerce platform supporting browsing, cart management, and checkout via RESTful APIs.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | React, Express, MongoDB, REST API, Stripe, TailwindCSS |
-| **Scale** | Full product → cart → order flow with persistent MongoDB storage |
-| **Performance** | RESTful architecture enabling clean frontend–backend separation |
-| **Security** | JWT-based authentication for secure login/signup flows |
-| **Impact** | End-to-end shopping experience across devices |
-| **Repository** | [GitHub](https://github.com/YashLagare/E-Com-Store) · [Live](https://e-com-store-1-mk69.onrender.com) |
-
-</details>
-
-<details>
-<summary><b>🍔 QuickBite — Multi-Role Food Delivery Platform</b></summary>
-<br/>
-
-Production-style food ordering and delivery platform built around a real multi-actor ecosystem: User, Shop Owner, and Delivery Partner.
+Food ordering built around three roles: User, Shop Owner, and Delivery Partner.
 
 | Aspect | Detail |
 |---|---|
 | **Stack** | MERN, Socket.IO, Redux Toolkit, Razorpay, Cloudinary |
-| **Scale** | Three distinct roles with role-based protected routes and dashboards |
-| **Performance** | Real-time order broadcasting (Pending → Preparing → Out for Delivery → Delivered) |
-| **Security** | JWT via HTTP-only cookies + Razorpay server-side signature verification |
-| **Impact** | Geo-based shop discovery using MongoDB 2dsphere indexing |
-| **Repository** | [GitHub](https://github.com/YashLagare/QuickBite) · [Live](https://quickbite-9jda.onrender.com) |
-
-The most architecturally complex project in the portfolio — a modular MVC backend with true multi-actor real-time coordination, not a standard CRUD app.
+| **Highlights** | Real-time order tracking, geo-based shop discovery (2dsphere), role-based dashboards |
+| **Security** | JWT in HTTP-only cookies, server-side payment signature verification |
+| **Links** | [GitHub](https://github.com/YashLagare/QuickBite) · [Live](https://quickbite-9jda.onrender.com) |
 
 </details>
 
 <details>
-<summary><b>🐦 Twitter Clone — Full Stack Social Media App</b></summary>
+<summary><b>📦 More Projects</b></summary>
 <br/>
 
-Social media application inspired by Twitter, supporting tweet creation, likes, and profile management.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | MERN, JWT, bcrypt.js, Cloudinary |
-| **Scale** | Full tweet lifecycle: create, like, and manage in real time |
-| **Performance** | Cloudinary-backed image pipeline for fast profile media uploads |
-| **Security** | JWT + bcrypt.js for secure credential handling |
-| **Impact** | Clean, fully responsive UI deployed to production on Render |
-| **Repository** | [GitHub](https://github.com/YashLagare/TWITTER-CLONE) · [Live](https://twitter-clone-c1gj.onrender.com) |
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **DevCanvas** | Community code sharing with real-time sync and Pro tier | Next.js, Convex, Clerk, Monaco, Lemon Squeezy | [GitHub](https://github.com/YashLagare/DevCanvas) · [Live](https://dev-canvas-your-coding-workspace.vercel.app/) |
+| **DevScreen** | Online interview platform with role-based workflows | MERN, Clerk, Stream Chat, React Query, Inngest | [GitHub](https://github.com/YashLagare/Online-interview-platform) · [Live](https://online-interview-platform-r8d4.onrender.com) |
+| **Chatzy** | One-to-one real-time chat with live presence | MERN, Socket.IO, Zustand, JWT, DaisyUI | [GitHub](https://github.com/YashLagare/fullstack-chat-app) · [Live](https://fullstack-chat-app-ygde.onrender.com) |
+| **E-Com Store** | Product browsing, cart, and Stripe checkout | MERN, REST API, Stripe, Tailwind CSS | [GitHub](https://github.com/YashLagare/E-Com-Store) · [Live](https://e-com-store-1-mk69.onrender.com) |
+| **Twitter Clone** | Posts, likes, and profile management | MERN, JWT, bcrypt.js, Cloudinary | [GitHub](https://github.com/YashLagare/TWITTER-CLONE) · [Live](https://twitter-clone-c1gj.onrender.com) |
 
 </details>
 
@@ -318,35 +222,15 @@ Social media application inspired by Twitter, supporting tweet creation, likes, 
 **Frontend Developer Intern · NeoSao Services Pvt. Ltd.**
 `July 2025 – June 2026`
 
-Built responsive, production-grade client applications using React.js, Next.js, TypeScript, and Tailwind CSS.
-
-- Developed and maintained reusable React/Next.js component libraries used across multiple client-facing production applications, reducing duplicate UI code and speeding up feature delivery
-- Integrated REST APIs end-to-end across 15+ client-facing production applications, connecting frontend interfaces to backend services and handling 30+ distinct data workflows (orders, auth, admin CRUD, vendor management)
-- Optimized frontend performance and implemented Server-Side Rendering (SSR) patterns, improving page load behavior and SEO-readiness
-- Collaborated within an Agile team, participating in code reviews, Git-based version control workflows, and cross-functional feature delivery
-
-`React.js` `Next.js` `TypeScript` `Tailwind CSS` `REST APIs` `SSR` `Agile` `Git`
-
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
-
-## 🟣 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| Full-Stack Developer Certificate | Awarded by Graphy (30dc.graphy.com) — Issued 13 November 2025 |
-| JavaScript & React JS Certificate | Awarded by Graphy (30dc.graphy.com) — Issued 05 June 2026 |
-| Production API Integration | Delivered REST API integrations across 15+ live client applications during internship tenure |
-| Reusable Component Architecture | Built shared React/Next.js component libraries adopted across multiple production codebases |
-
-</div>
+- Delivered responsive, production-grade client applications using React.js, Next.js, TypeScript, and Tailwind CSS across 15+ client-facing projects
+- Developed and maintained reusable React/Next.js component libraries, reducing duplicate UI code and speeding up feature delivery
+- Integrated REST APIs end-to-end, handling 30+ distinct data workflows (orders, auth, admin CRUD, vendor management)
+- Optimized frontend performance and implemented SSR patterns, improving page load behavior and SEO-readiness
+- Collaborated in an Agile team through code reviews, Git-based workflows, and cross-functional feature delivery
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 
 ## 🟣 Certifications
-
-**Graphy**
 
 [![Full-Stack Developer Certificate](https://img.shields.io/badge/Full--Stack%20Developer%20Certificate-30dc.graphy.com-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)](https://30dc.graphy.com/verify-certificate?serialno=N3NS5WJH)
 `Issued 13 November 2025`
@@ -370,15 +254,7 @@ Built responsive, production-grade client applications using React.js, Next.js, 
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YashLagare&hide_border=true&theme=tokyonight&background=0D0221&stroke=8B5CF6&ring=A78BFA&fire=C4B5FD&currStreakLabel=E9D5FF" />
-
-</div>
-
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
-
-## 🟣 Contribution Activity
-
-<div align="center">
+<img src="https://streak-stats.demolab.com/?user=YashLagare&hide_border=true&theme=tokyonight&background=0D0221&stroke=8B5CF6&ring=A78BFA&fire=C4B5FD&currStreakLabel=E9D5FF" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YashLagare&theme=tokyo-night&bg_color=0D0221&color=A78BFA&line=8B5CF6&point=E9D5FF&hide_border=true" width="100%"/>
 
@@ -390,43 +266,17 @@ Built responsive, production-grade client applications using React.js, Next.js, 
 
 ```yaml
 learning:
-  - Advanced MERN Stack
   - Next.js (App Router & Server Actions)
   - TypeScript at scale
   - System Design
-
 building:
-  - Full-stack, production-style web applications
-  - AI-integrated product features
+  - AI-integrated, production-style SaaS applications
   - Reusable component architectures
-
 exploring:
-  - Backend scalability patterns
-  - Real-time system design (Socket.IO, Stream)
+  - RAG and AI workflow automation
+  - Backend scalability and real-time system design
   - Open-source contribution
-
-open_to:
-  - Frontend Developer
-  - Full Stack Developer
-  - Web Developer
-  - React Developer
-  - Software Engineer
-  - MERN Stack Developer
-  - Next.js Developer
 ```
-
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
-
-## 🟣 Connect With Me
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/yashlagare77@gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashlagare77@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashlagare)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YashLagare)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2E1065?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-five-opal-53.vercel.app/)
-
-</div>
 
 <div align="center">
 
